@@ -1,10 +1,16 @@
 # atlas-140-tinyfreaky
 
-MicroFreak-ish 8-voice synth packing 16 engines (Karplus-Strong, Modal, Formant, Speech, FM) + Akai Force port
+**Four engines** · Blend plucked, metallic, vowel and FM layers.
+
+![Atlas 140 Four engines CLAP editor with String, Modal, Vowel and Index controls](docs/screenshot.png)
+
+[More in Wavetables and textures](https://github.com/offlineartisan/gedk-atlas#wavetables-and-textures) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [MagicStino/TinyFreaky](https://github.com/MagicStino/TinyFreaky) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — MicroFreak-ish 8-voice synth packing 16 engines (Karplus-Strong, Modal, Formant, Speech, FM) + Akai Force port
 
 ## Download (Linux & macOS CLAP)
 
